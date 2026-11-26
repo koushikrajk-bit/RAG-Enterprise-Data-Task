@@ -1,0 +1,53 @@
+
+[
+  {
+    "id": 1,
+    "question": "What does HR-204 say about annual leave?",
+    "expected_source": "test_hr_policy.json"
+  },
+  {
+    "id": 2,
+    "question": "What time do employees start and finish work?",
+    "expected_source": "hr_policy.pdf"
+  },
+  {
+    "id": 3,
+    "question": "How many annual leave days are provided each year?",
+    "expected_source": "leave_policy.pdf"
+  },
+  {
+    "id": 4,
+    "question": "What are the IT security password requirements?",
+    "expected_source": "it_security_policy.pdf"
+  },
+  {
+    "id": 5,
+    "question": "Which department does employee John work in?",
+    "expected_source": "employees.csv"
+  },
+  {
+    "id": 6,
+    "question": "Find the record for employee Sarah.",
+    "expected_source": "employees.csv"
+  },
+  {
+    "id": 7,
+    "question": "What is the leave policy for requesting time off?",
+    "expected_source": "leave_policy.pdf"
+  },
+  {
+    "id": 8,
+    "question": "How should employees report attendance concerns?",
+    "expected_source": "hr_policy.pdf"
+  },
+  {
+    "id": 9,
+    "question": "What security practices protect company information?",
+    "expected_source": "it_security_policy.pdf"
+  },
+  {
+    "id": 10,
+    "question": "Which employee belongs to the Finance department?",
+    "expected_source": "employees.csv"
+  }
+]

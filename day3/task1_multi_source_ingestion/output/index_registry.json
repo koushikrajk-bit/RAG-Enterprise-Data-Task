@@ -1,0 +1,27 @@
+{
+  "hr_policy.pdf": {
+    "file_hash": "ef618bc0d85403055183d9f96d290589116c854050bd730d59c1db19c98f008e",
+    "chunk_count": 60,
+    "last_synced_at": "2026-11-26T11:49:35.978181+00:00"
+  },
+  "it_security_policy.pdf": {
+    "file_hash": "a711a247dc0991205c502b122a9c7f94cd7553d46dac7857c8a00227fe45e909",
+    "chunk_count": 60,
+    "last_synced_at": "2026-11-26T11:49:36.029827+00:00"
+  },
+  "leave_policy.pdf": {
+    "file_hash": "38561fbdaab8ca7a3e44d20781d817156d44c8ce2ff495c1295cf7e2b657509a",
+    "chunk_count": 60,
+    "last_synced_at": "2026-11-26T11:49:36.079332+00:00"
+  },
+  "employees.csv": {
+    "file_hash": "3b7c34be960ae9f84473d941b23f12aba059379cf23e0d747109f9486489c7ec",
+    "chunk_count": 210,
+    "last_synced_at": "2026-11-26T11:49:36.108488+00:00"
+  },
+  "leaves.csv": {
+    "file_hash": "dcd6aa6e7acc39cda6d4704b30b33f7b5da2833226963b307d8caf39c7ecf394",
+    "chunk_count": 210,
+    "last_synced_at": "2026-11-26T11:49:36.132752+00:00"
+  }
+}

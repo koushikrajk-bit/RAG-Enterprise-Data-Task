@@ -1,0 +1,173 @@
+[
+    {
+        "content": "Employee ID | Name | Leave Balance",
+        "metadata": {
+            "source": "new.xlsx",
+            "page": 1,
+            "section_heading": "Employee Leave",
+            "creation_date": "2026-11-26T06:15:04.708928+00:00"
+        }
+    },
+    {
+        "content": "101 | John | 15",
+        "metadata": {
+            "source": "new.xlsx",
+            "page": 1,
+            "section_heading": "Employee Leave",
+            "creation_date": "2026-11-26T06:15:04.708928+00:00"
+        }
+    },
+    {
+        "content": "102 | Sarah | 12",
+        "metadata": {
+            "source": "new.xlsx",
+            "page": 1,
+            "section_heading": "Employee Leave",
+            "creation_date": "2026-11-26T06:15:04.708928+00:00"
+        }
+    },
+    {
+        "content": "103 | David | 18",
+        "metadata": {
+            "source": "new.xlsx",
+            "page": 1,
+            "section_heading": "Employee Leave",
+            "creation_date": "2026-11-26T06:15:04.708928+00:00"
+        }
+    },
+    {
+        "content": "104 | Mary | 10",
+        "metadata": {
+            "source": "new.xlsx",
+            "page": 1,
+            "section_heading": "Employee Leave",
+            "creation_date": "2026-11-26T06:15:04.708928+00:00"
+        }
+    },
+    {
+        "content": "Company Policy",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "Company Policy",
+            "creation_date": "2026-11-26T06:15:04.615188+00:00"
+        }
+    },
+    {
+        "content": "Leave Policy",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "Leave Policy",
+            "creation_date": "2026-11-26T06:15:04.615188+00:00"
+        }
+    },
+    {
+        "content": "Employees receive 20 days of annual leave.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "Leave Policy",
+            "creation_date": "2026-11-26T06:15:04.615188+00:00"
+        }
+    },
+    {
+        "content": "Leave requests must be approved by managers.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "Leave requests must be approved by managers.",
+            "creation_date": "2026-11-26T06:15:04.615188+00:00"
+        }
+    },
+    {
+        "content": "Unused leave follows company policy.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "Leave requests must be approved by managers.",
+            "creation_date": "2026-11-26T06:15:04.615188+00:00"
+        }
+    },
+    {
+        "content": "Employee Leave Handbook",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "General",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Annual Leave",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Annual Leave",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Employees receive 20 days of annual leave.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Annual Leave",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Sick Leave",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Sick Leave",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Employees can request sick leave with proper documentation.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Sick Leave",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Leave Approval",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Leave Approval",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Managers must approve employee leave requests.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Leave Approval",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Emergency Leave",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Emergency Leave",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    },
+    {
+        "content": "Employees can request emergency leave with manager approval.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Emergency Leave",
+            "creation_date": "2026-11-26T06:15:04.677685+00:00"
+        }
+    }
+]

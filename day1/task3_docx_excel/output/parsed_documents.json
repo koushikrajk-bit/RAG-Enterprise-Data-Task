@@ -1,0 +1,105 @@
+{
+    "docx": {
+        "source": "employee_handbook.docx",
+        "headings": [
+            "Employee Handbook",
+            "Working Hours",
+            "Leave Policy",
+            "Employee Details"
+        ],
+        "tables": [
+            [
+                {
+                    "Employee ID": "101",
+                    "Name": "Arun",
+                    "Department": "IT"
+                },
+                {
+                    "Employee ID": "102",
+                    "Name": "Priya",
+                    "Department": "HR"
+                },
+                {
+                    "Employee ID": "103",
+                    "Name": "Rahul",
+                    "Department": "Finance"
+                }
+            ]
+        ],
+        "rag_text": [
+            "Employee record: Employee ID: 101, Name: Arun, Department: IT",
+            "Employee record: Employee ID: 102, Name: Priya, Department: HR",
+            "Employee record: Employee ID: 103, Name: Rahul, Department: Finance",
+            "Employee Handbook",
+            "Working Hours",
+            "Employees work from 9 AM to 6 PM, Monday to Friday.",
+            "Leave Policy",
+            "Employees receive 18 days of paid leave every year.",
+            "Employee Details"
+        ],
+        "time_seconds": 0.065
+    },
+    "excel": {
+        "source": "company_data.xlsx",
+        "sheets": {
+            "Employees": {
+                "shape": [
+                    3,
+                    4
+                ],
+                "records": [
+                    {
+                        "Employee ID": "101",
+                        "Name": "Arun",
+                        "Department": "IT",
+                        "Salary": "35000"
+                    },
+                    {
+                        "Employee ID": "102",
+                        "Name": "Priya",
+                        "Department": "HR",
+                        "Salary": "40000"
+                    },
+                    {
+                        "Employee ID": "103",
+                        "Name": "Rahul",
+                        "Department": "Finance",
+                        "Salary": "45000"
+                    }
+                ]
+            },
+            "Products": {
+                "shape": [
+                    3,
+                    3
+                ],
+                "records": [
+                    {
+                        "Product ID": "201",
+                        "Product Name": "Laptop",
+                        "Price": "75000"
+                    },
+                    {
+                        "Product ID": "202",
+                        "Product Name": "Monitor",
+                        "Price": "18000"
+                    },
+                    {
+                        "Product ID": "203",
+                        "Product Name": "Keyboard",
+                        "Price": "2500"
+                    }
+                ]
+            }
+        },
+        "rag_text": [
+            "Employees record: Employee ID: 101, Name: Arun, Department: IT, Salary: 35000",
+            "Employees record: Employee ID: 102, Name: Priya, Department: HR, Salary: 40000",
+            "Employees record: Employee ID: 103, Name: Rahul, Department: Finance, Salary: 45000",
+            "Products record: Product ID: 201, Product Name: Laptop, Price: 75000",
+            "Products record: Product ID: 202, Product Name: Monitor, Price: 18000",
+            "Products record: Product ID: 203, Product Name: Keyboard, Price: 2500"
+        ],
+        "time_seconds": 0.062
+    }
+}

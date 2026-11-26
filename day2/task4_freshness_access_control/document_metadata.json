@@ -1,0 +1,19 @@
+{
+    "employee_handbook.txt": {
+        "source": "C:\\Users\\Admin\\Desktop\\day2\\task4_freshness_access_control\\data\\employee_handbook.txt",
+        "last_synced_at": "2026-11-26T10:39:12.478407+00:00",
+        "allowed_roles": [
+            "employee",
+            "hr"
+        ],
+        "content": "Employee Handbook\n\n1. Working Hours\nEmployees work from 9 AM to 6 PM.\n\n2. Leave Policy\nEmployees receive 20 days of annual leave.\n\n3. Support\nEmployees can contact the IT support team for technical assistance.\n\n4. Remote Work\nEmployees may work remotely with manager approval.\n"
+    },
+    "hr_salary_policy.txt": {
+        "source": "C:\\Users\\Admin\\Desktop\\day2\\task4_freshness_access_control\\data\\hr_salary_policy.txt",
+        "last_synced_at": "2026-11-26T10:32:21.573521+00:00",
+        "allowed_roles": [
+            "hr"
+        ],
+        "content": "Confidential HR Salary Policy\n\n1. Salary Review\nEmployee salaries are reviewed annually.\n\n2. Salary Information\nSalary details are confidential and can only be accessed by authorized HR personnel.\n\n3. Compensation\nSalary adjustments are determined by performance and company policy.\n"
+    }
+}

@@ -1,0 +1,9 @@
+﻿Question,Route chosen,Correct route (Y/N),Answer correct (Y/N)
+What are the standard working hours?,RAG,Y,Y
+How many annual leave days do employees receive?,BOTH,N,N
+What security measures are required for passwords and MFA?,RAG,Y,Y
+What is employee 101's remaining annual leave balance?,SQL,Y,Y
+Show employee 102's payslip for 2026-11.,SQL,Y,Y
+How many employees work in the IT department?,SQL,Y,Y
+"What is the annual leave policy, and how many leave days does employee 101 have remaining?",BOTH,Y,Y
+"What does the IT security policy say about passwords, and how many employees are in IT?",BOTH,Y,Y

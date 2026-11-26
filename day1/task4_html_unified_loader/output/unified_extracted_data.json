@@ -1,0 +1,142 @@
+[
+    {
+        "text": "Company Policy Manual\nThis document describes the company policies and guidelines for all employees.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 1"
+    },
+    {
+        "text": "Introduction\nOur organization follows professional standards, transparency and\nemployee-friendly practices.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 2"
+    },
+    {
+        "text": "Leave Policy\nEmployees are entitled to 20 days of paid leave annually. Leave requests must be\napproved by managers.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 3"
+    },
+    {
+        "text": "Attendance\nEmployees must report to work on time. Attendance is recorded using the company\nattendance system.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 4"
+    },
+    {
+        "text": "Working Hours\nThe standard working schedule is 9 AM to 6 PM, Monday through Friday.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 5"
+    },
+    {
+        "text": "Code of Conduct\nEmployees must maintain professional behavior, respect colleagues and follow\ncompany rules.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 6"
+    },
+    {
+        "text": "Information Security\nCompany data must be protected. Employees must not share confidential\ninformation.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 7"
+    },
+    {
+        "text": "Work From Home\nEmployees may request remote work with prior approval from their reporting\nmanager.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 8"
+    },
+    {
+        "text": "Performance Review\nEmployee performance is reviewed every six months based on goals and\nachievements.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 9"
+    },
+    {
+        "text": "Salary and Benefits\nEmployees receive monthly salaries along with applicable insurance and other\nbenefits.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 10"
+    },
+    {
+        "text": "Employee Responsibilities\nEmployees must complete assigned work, maintain quality and communicate\neffectively.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 11"
+    },
+    {
+        "text": "Conclusion\nAll employees are expected to understand and follow the policies described in this\nmanual.",
+        "source": "company_policy.pdf",
+        "page_or_section": "Page 12"
+    },
+    {
+        "text": "Employee Handbook",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Paragraph 1"
+    },
+    {
+        "text": "Working Hours",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Paragraph 2"
+    },
+    {
+        "text": "Employees work from 9 AM to 6 PM, Monday to Friday.",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Paragraph 3"
+    },
+    {
+        "text": "Leave Policy",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Paragraph 4"
+    },
+    {
+        "text": "Employees receive 18 days of paid leave every year.",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Paragraph 5"
+    },
+    {
+        "text": "Employee Details",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Paragraph 6"
+    },
+    {
+        "text": "Employee ID: 101 | Name: Arun | Department: IT",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Table 1, Row 1"
+    },
+    {
+        "text": "Employee ID: 102 | Name: Priya | Department: HR",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Table 1, Row 2"
+    },
+    {
+        "text": "Employee ID: 103 | Name: Rahul | Department: Finance",
+        "source": "employee_handbook.docx",
+        "page_or_section": "Table 1, Row 3"
+    },
+    {
+        "text": "Employee ID: 101 | Name: Arun | Department: IT | Salary: 35000",
+        "source": "company_data.xlsx",
+        "page_or_section": "Sheet Employees, Row 2"
+    },
+    {
+        "text": "Employee ID: 102 | Name: Priya | Department: HR | Salary: 40000",
+        "source": "company_data.xlsx",
+        "page_or_section": "Sheet Employees, Row 3"
+    },
+    {
+        "text": "Employee ID: 103 | Name: Rahul | Department: Finance | Salary: 45000",
+        "source": "company_data.xlsx",
+        "page_or_section": "Sheet Employees, Row 4"
+    },
+    {
+        "text": "Product ID: 201 | Product Name: Laptop | Price: 75000",
+        "source": "company_data.xlsx",
+        "page_or_section": "Sheet Products, Row 2"
+    },
+    {
+        "text": "Product ID: 202 | Product Name: Monitor | Price: 18000",
+        "source": "company_data.xlsx",
+        "page_or_section": "Sheet Products, Row 3"
+    },
+    {
+        "text": "Product ID: 203 | Product Name: Keyboard | Price: 2500",
+        "source": "company_data.xlsx",
+        "page_or_section": "Sheet Products, Row 4"
+    },
+    {
+        "text": "Company Knowledge Base\nAbout Our Company\nABC Technologies provides software development\n    and IT support services.\nCustomer Support\nCustomers can contact support from Monday to Friday,\n    between 9 AM and 6 PM.\nTechnical Assistance\nOur technical team helps customers resolve software\n    installation and troubleshooting problems.",
+        "source": "company_knowledge.html",
+        "page_or_section": "HTML Content"
+    }
+]

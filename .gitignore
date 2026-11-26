@@ -1,0 +1,21 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+
+# Vector database and temporary files
+chroma_db/
+*.log
+
+# Windows files
+Thumbs.db

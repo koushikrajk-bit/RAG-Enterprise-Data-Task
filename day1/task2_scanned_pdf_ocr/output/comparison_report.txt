@@ -1,0 +1,29 @@
+
+OCR COMPARISON REPORT
+=====================
+
+Reference text word count:
+0
+
+OCR accuracy estimate:
+100.0%
+
+OCR method:
+OCR
+
+OCR processing time:
+3.583 seconds
+
+OCR FAILURE REASONS AND IMPROVEMENTS
+====================================
+
+1. Low image resolution:
+   Improvement: Scan at 300 DPI or higher.
+
+2. Skewed or rotated pages:
+   Improvement: Straighten and correct page orientation
+   before OCR.
+
+3. Poor image quality or incorrect language:
+   Improvement: Improve contrast, remove noise, and
+   install the correct Tesseract language pack.

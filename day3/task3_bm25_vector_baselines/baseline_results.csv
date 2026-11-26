@@ -1,0 +1,11 @@
+﻿Question,BM25 hit (Y/N),Vector hit (Y/N)
+What does HR-204 say about annual leave?,Y,Y
+What time do employees start and finish work?,Y,Y
+How many annual leave days are provided each year?,Y,Y
+What are the IT security password requirements?,Y,Y
+Which department does employee John work in?,Y,Y
+Find the record for employee Sarah.,N,Y
+What is the leave policy for requesting time off?,N,Y
+How should employees report attendance concerns?,Y,Y
+What security practices protect company information?,N,Y
+Which employee belongs to the Finance department?,N,Y

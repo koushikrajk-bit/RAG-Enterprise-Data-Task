@@ -1,0 +1,4 @@
+1. BM25 performs well when questions contain exact keywords, policy codes, names, and technical terms.
+2. Vector search performs well when questions use different words but have similar meanings to the stored documents.
+3. BM25 may miss results when the query uses synonyms or describes information indirectly.
+4. Vector search may struggle with exact identifiers, while hybrid search can combine keyword matching and semantic understanding.

@@ -1,0 +1,15 @@
+Employee record: Employee ID: 101, Name: Arun, Department: IT
+Employee record: Employee ID: 102, Name: Priya, Department: HR
+Employee record: Employee ID: 103, Name: Rahul, Department: Finance
+Employee Handbook
+Working Hours
+Employees work from 9 AM to 6 PM, Monday to Friday.
+Leave Policy
+Employees receive 18 days of paid leave every year.
+Employee Details
+Employees record: Employee ID: 101, Name: Arun, Department: IT, Salary: 35000
+Employees record: Employee ID: 102, Name: Priya, Department: HR, Salary: 40000
+Employees record: Employee ID: 103, Name: Rahul, Department: Finance, Salary: 45000
+Products record: Product ID: 201, Product Name: Laptop, Price: 75000
+Products record: Product ID: 202, Product Name: Monitor, Price: 18000
+Products record: Product ID: 203, Product Name: Keyboard, Price: 2500

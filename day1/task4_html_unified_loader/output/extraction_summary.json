@@ -1,0 +1,26 @@
+[
+    {
+        "file_type": ".PDF",
+        "file_name": "company_policy.pdf",
+        "items_extracted": 12,
+        "time_seconds": 0.027
+    },
+    {
+        "file_type": ".DOCX",
+        "file_name": "employee_handbook.docx",
+        "items_extracted": 9,
+        "time_seconds": 0.023
+    },
+    {
+        "file_type": ".XLSX",
+        "file_name": "company_data.xlsx",
+        "items_extracted": 6,
+        "time_seconds": 0.576
+    },
+    {
+        "file_type": ".HTML",
+        "file_name": "company_knowledge.html",
+        "items_extracted": 1,
+        "time_seconds": 0.304
+    }
+]

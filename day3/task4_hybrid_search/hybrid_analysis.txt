@@ -1,0 +1,14 @@
+HYBRID SEARCH - WEIGHT ANALYSIS
+
+BM25 weight | Vector weight | Hybrid hits
+0.25 | 0.75 | 10/10
+0.50 | 0.50 | 10/10
+0.75 | 0.25 | 8/10
+
+Selected BM25 weight: 0.50
+Selected Vector weight: 0.50
+
+Justification:
+The selected weight produced the highest top-3 hit count among the tested weight combinations.
+Weighted Reciprocal Rank Fusion combines keyword-based BM25 ranking with semantic vector ranking.
+This helps retrieve documents using both exact terms and meaning-based matches.
