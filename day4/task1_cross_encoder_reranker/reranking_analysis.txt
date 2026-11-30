@@ -1,0 +1,25 @@
+CROSS-ENCODER RERANKER - EVALUATION REPORT
+
+Total questions: 10
+Hybrid retrieval depth: 20
+Final retained chunks: 5
+Cross-Encoder model: cross-encoder/ms-marco-MiniLM-L-6-v2
+
+AVERAGE CORRECT SOURCE RANK
+Before reranking: 1.20
+After reranking: 1.10
+
+Questions with source found before reranking: 10/10
+Questions with source found after reranking: 10/10
+Correct source in final top 5: 10/10
+Average Cross-Encoder latency: 788.71 ms/question
+
+RANKING EVALUATION NOTE
+Correct rank is the first chunk matching the expected source.
+This is a source-level relevance proxy, not exact chunk-level ground truth.
+Average ranks use questions where the expected source was found.
+
+BI-ENCODER VS CROSS-ENCODER
+1. A bi-encoder independently converts queries and documents into embeddings.
+2. A cross-encoder jointly processes a query and document to produce a relevance score.
+3. Bi-encoders are efficient for retrieval; cross-encoders improve ranking quality but add latency.

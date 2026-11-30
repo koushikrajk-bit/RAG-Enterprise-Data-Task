@@ -1,0 +1,31 @@
+
+{"question":"What are the company's working hours?","ground_truth":"Employees work from 9 AM to 6 PM, Monday to Friday.","source":"hr_policy.pdf","page":"Page 1"}
+{"question":"How should employees record attendance?","ground_truth":"All employees must record attendance every working day.","source":"hr_policy.pdf","page":"Page 2"}
+{"question":"How often is employee performance reviewed?","ground_truth":"Employee performance is reviewed annually.","source":"hr_policy.pdf","page":"Page 3"}
+{"question":"What approval is required for remote work?","ground_truth":"Remote work requires manager approval.","source":"hr_policy.pdf","page":"Page 4"}
+{"question":"What percentage salary increase is guaranteed after an annual performance review?","ground_truth":"I don't know","source":"hr_policy.pdf","page":"Page 3"}
+{"question":"Must employees share their passwords with colleagues?","ground_truth":"No. Employees must never share their credentials with another person.","source":"it_security_policy.pdf","page":"Page 1"}
+{"question":"What authentication requirement applies to company accounts?","ground_truth":"Multi-Factor Authentication (MFA) must be enabled for company accounts.","source":"it_security_policy.pdf","page":"Page 2"}
+{"question":"Can confidential company information be shared externally without authorization?","ground_truth":"No. Confidential company information must not be shared externally without authorization.","source":"it_security_policy.pdf","page":"Page 3"}
+{"question":"Where must employees report security incidents?","ground_truth":"Security incidents must be reported immediately to IT support.","source":"it_security_policy.pdf","page":"Page 4"}
+{"question":"What is the minimum password length required by the IT policy?","ground_truth":"I don't know","source":"it_security_policy.pdf","page":"Page 1"}
+{"question":"How many annual leave days do employees receive each year?","ground_truth":"Employees receive 20 days of annual leave per year.","source":"leave_policy.pdf","page":"Page 1"}
+{"question":"When should employees notify their manager about sick leave?","ground_truth":"Employees should notify their manager as early as reasonably possible.","source":"leave_policy.pdf","page":"Page 2"}
+{"question":"What approval is required before taking planned leave?","ground_truth":"Employees must obtain manager approval before taking planned leave. Requests should be submitted in advance.","source":"leave_policy.pdf","page":"Page 3"}
+{"question":"How are public holiday schedules communicated?","ground_truth":"Holiday schedules are communicated to employees.","source":"leave_policy.pdf","page":"Page 5"}
+{"question":"What is the maximum number of unused leave days that can be carried forward?","ground_truth":"I don't know","source":"leave_policy.pdf","page":"Page 4"}
+{"question":"Which department does employee John belong to?","ground_truth":"IT","source":"employees.csv","page":null}
+{"question":"Which department does employee Sarah belong to?","ground_truth":"HR","source":"employees.csv","page":null}
+{"question":"What is David's department?","ground_truth":"Finance","source":"employees.csv","page":null}
+{"question":"Which department does Emma work in?","ground_truth":"Sales","source":"employees.csv","page":null}
+{"question":"How many annual leave days remain for employee 101?","ground_truth":"20 days","source":"leaves.csv","page":null}
+{"question":"How many annual leave days remain for employee 102?","ground_truth":"19 days","source":"leaves.csv","page":null}
+{"question":"How many annual leave days remain for employee 103?","ground_truth":"18 days","source":"leaves.csv","page":null}
+{"question":"What is John's email address in the employee records?","ground_truth":"I don't know","source":"employees.csv","page":null}
+{"question":"What is John's net salary for October 2026 according to the payslips table?","ground_truth":"40500.0","source":"payslips","page":null}
+{"question":"What is Sarah's net salary for October 2026 according to the payslips table?","ground_truth":"42750.0","source":"payslips","page":null}
+{"question":"What is David's net salary for October 2026 according to the payslips table?","ground_truth":"45000.0","source":"payslips","page":null}
+{"question":"What department does employee 103 belong to according to the SQL employees table?","ground_truth":"Finance","source":"employees","page":null}
+{"question":"What is Sarah's salary in the SQL employees table?","ground_truth":"47500.0","source":"employees","page":null}
+{"question":"How many annual leave days remain for employee 102 in the SQL leaves table?","ground_truth":"19 days","source":"leaves","page":null}
+{"question":"What is John's bonus amount in the SQL database?","ground_truth":"I don't know","source":"employees","page":null}

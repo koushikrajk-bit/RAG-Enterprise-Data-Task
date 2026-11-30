@@ -1,0 +1,8 @@
+
+retrieval:
+  use_bm25: true
+  use_vector: true
+  use_reranker: true
+
+  top_k: 5
+  chunk_size: 500

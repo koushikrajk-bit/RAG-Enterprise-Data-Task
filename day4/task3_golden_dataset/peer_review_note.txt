@@ -1,0 +1,34 @@
+GOLDEN DATASET - PEER REVIEW NOTE
+================================
+
+Total questions: 30
+Questions selected for peer review: 10
+
+Review checklist:
+1. Questions are clear and easy to understand.
+2. Questions are grammatically correct.
+3. Expected answers match the source content.
+4. Source names are correct.
+5. PDF page references are correct.
+6. Unanswerable questions correctly use "I don't know".
+
+Questions reviewed:
+1. What are the company's working hours?
+2. How should employees report attendance?
+3. What is the company's remote work policy?
+4. Are employees allowed to share passwords?
+5. Is multi-factor authentication enabled?
+6. How many annual leave days are provided each year?
+7. Which department does employee John work in?
+8. Which department does employee Sarah work in?
+9. What was John's net salary in October 2026?
+10. What was Sarah's net salary in October 2026?
+
+Review result:
+The selected questions were checked for clarity, expected-answer
+accuracy, and source relevance.
+
+Dataset validation:
+30 questions passed JSONL validation.
+5 unanswerable questions included.
+All questions are unique.

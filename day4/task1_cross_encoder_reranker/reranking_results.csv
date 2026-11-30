@@ -1,0 +1,11 @@
+﻿Question,Expected Source,Candidates Retrieved,Correct Rank Before,Correct Rank After,Cross Encoder Latency (ms),Correct Source in Top 5
+What does HR-204 say about annual leave?,test_hr_policy.json,20,1,1,881.72,Y
+What time do employees start and finish work?,hr_policy.pdf,20,1,1,1041.73,Y
+How many annual leave days are provided each year?,leave_policy.pdf,20,1,2,840.12,Y
+What are the IT security password requirements?,it_security_policy.pdf,20,1,1,754.31,Y
+Which department does employee John work in?,employees.csv,20,1,1,156.51,Y
+Find the record for employee Sarah.,employees.csv,20,2,1,746.25,Y
+What is the leave policy for requesting time off?,leave_policy.pdf,20,1,1,865.21,Y
+How should employees report attendance concerns?,hr_policy.pdf,20,1,1,1070.4,Y
+What security practices protect company information?,it_security_policy.pdf,20,1,1,790.51,Y
+Which employee belongs to the Finance department?,employees.csv,20,2,1,740.35,Y
