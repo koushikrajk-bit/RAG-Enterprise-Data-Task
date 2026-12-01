@@ -1,0 +1,91 @@
+﻿configuration,question,expected_source,source_hit,latency_ms,reranker_latency_ms
+Vector Only,What are the company's working hours?,hr_policy.pdf,True,30.64,0.0
+Vector Only,How should employees record attendance?,hr_policy.pdf,True,30.08,0.0
+Vector Only,How often is employee performance reviewed?,hr_policy.pdf,True,33.03,0.0
+Vector Only,What approval is required for remote work?,hr_policy.pdf,True,29.0,0.0
+Vector Only,What percentage salary increase is guaranteed after an annual performance review?,hr_policy.pdf,True,36.76,0.0
+Vector Only,Must employees share their passwords with colleagues?,it_security_policy.pdf,True,33.2,0.0
+Vector Only,What authentication requirement applies to company accounts?,it_security_policy.pdf,True,33.99,0.0
+Vector Only,Can confidential company information be shared externally without authorization?,it_security_policy.pdf,True,34.08,0.0
+Vector Only,Where must employees report security incidents?,it_security_policy.pdf,True,36.31,0.0
+Vector Only,What is the minimum password length required by the IT policy?,it_security_policy.pdf,True,33.55,0.0
+Vector Only,How many annual leave days do employees receive each year?,leave_policy.pdf,True,35.65,0.0
+Vector Only,When should employees notify their manager about sick leave?,leave_policy.pdf,True,35.98,0.0
+Vector Only,What approval is required before taking planned leave?,leave_policy.pdf,True,33.29,0.0
+Vector Only,How are public holiday schedules communicated?,leave_policy.pdf,True,26.7,0.0
+Vector Only,What is the maximum number of unused leave days that can be carried forward?,leave_policy.pdf,True,26.14,0.0
+Vector Only,Which department does employee John belong to?,employees.csv,True,30.9,0.0
+Vector Only,Which department does employee Sarah belong to?,employees.csv,True,25.09,0.0
+Vector Only,What is David's department?,employees.csv,True,23.82,0.0
+Vector Only,Which department does Emma work in?,employees.csv,True,22.85,0.0
+Vector Only,How many annual leave days remain for employee 101?,leaves.csv,False,24.37,0.0
+Vector Only,How many annual leave days remain for employee 102?,leaves.csv,False,22.99,0.0
+Vector Only,How many annual leave days remain for employee 103?,leaves.csv,False,30.53,0.0
+Vector Only,What is John's email address in the employee records?,employees.csv,True,29.26,0.0
+Vector Only,What is John's net salary for October 2026 according to the payslips table?,payslips,False,24.55,0.0
+Vector Only,What is Sarah's net salary for October 2026 according to the payslips table?,payslips,False,34.47,0.0
+Vector Only,What is David's net salary for October 2026 according to the payslips table?,payslips,False,30.47,0.0
+Vector Only,What department does employee 103 belong to according to the SQL employees table?,employees,False,23.99,0.0
+Vector Only,What is Sarah's salary in the SQL employees table?,employees,False,31.28,0.0
+Vector Only,How many annual leave days remain for employee 102 in the SQL leaves table?,leaves,False,30.12,0.0
+Vector Only,What is John's bonus amount in the SQL database?,employees,False,35.77,0.0
+Hybrid Search,What are the company's working hours?,hr_policy.pdf,True,36.18,0.0
+Hybrid Search,How should employees record attendance?,hr_policy.pdf,True,34.01,0.0
+Hybrid Search,How often is employee performance reviewed?,hr_policy.pdf,True,30.45,0.0
+Hybrid Search,What approval is required for remote work?,hr_policy.pdf,True,36.29,0.0
+Hybrid Search,What percentage salary increase is guaranteed after an annual performance review?,hr_policy.pdf,True,38.61,0.0
+Hybrid Search,Must employees share their passwords with colleagues?,it_security_policy.pdf,True,29.8,0.0
+Hybrid Search,What authentication requirement applies to company accounts?,it_security_policy.pdf,True,32.21,0.0
+Hybrid Search,Can confidential company information be shared externally without authorization?,it_security_policy.pdf,True,32.6,0.0
+Hybrid Search,Where must employees report security incidents?,it_security_policy.pdf,True,26.21,0.0
+Hybrid Search,What is the minimum password length required by the IT policy?,it_security_policy.pdf,True,32.12,0.0
+Hybrid Search,How many annual leave days do employees receive each year?,leave_policy.pdf,True,30.74,0.0
+Hybrid Search,When should employees notify their manager about sick leave?,leave_policy.pdf,True,37.12,0.0
+Hybrid Search,What approval is required before taking planned leave?,leave_policy.pdf,True,38.77,0.0
+Hybrid Search,How are public holiday schedules communicated?,leave_policy.pdf,True,21.86,0.0
+Hybrid Search,What is the maximum number of unused leave days that can be carried forward?,leave_policy.pdf,True,28.35,0.0
+Hybrid Search,Which department does employee John belong to?,employees.csv,True,26.91,0.0
+Hybrid Search,Which department does employee Sarah belong to?,employees.csv,True,27.82,0.0
+Hybrid Search,What is David's department?,employees.csv,True,22.16,0.0
+Hybrid Search,Which department does Emma work in?,employees.csv,True,21.1,0.0
+Hybrid Search,How many annual leave days remain for employee 101?,leaves.csv,True,26.93,0.0
+Hybrid Search,How many annual leave days remain for employee 102?,leaves.csv,True,32.35,0.0
+Hybrid Search,How many annual leave days remain for employee 103?,leaves.csv,True,22.23,0.0
+Hybrid Search,What is John's email address in the employee records?,employees.csv,True,27.03,0.0
+Hybrid Search,What is John's net salary for October 2026 according to the payslips table?,payslips,False,30.53,0.0
+Hybrid Search,What is Sarah's net salary for October 2026 according to the payslips table?,payslips,False,29.39,0.0
+Hybrid Search,What is David's net salary for October 2026 according to the payslips table?,payslips,False,31.69,0.0
+Hybrid Search,What department does employee 103 belong to according to the SQL employees table?,employees,False,27.77,0.0
+Hybrid Search,What is Sarah's salary in the SQL employees table?,employees,False,31.81,0.0
+Hybrid Search,How many annual leave days remain for employee 102 in the SQL leaves table?,leaves,False,38.71,0.0
+Hybrid Search,What is John's bonus amount in the SQL database?,employees,False,38.63,0.0
+Hybrid + Cross-Encoder,What are the company's working hours?,hr_policy.pdf,True,962.81,932.67
+Hybrid + Cross-Encoder,How should employees record attendance?,hr_policy.pdf,True,998.74,978.02
+Hybrid + Cross-Encoder,How often is employee performance reviewed?,hr_policy.pdf,True,1029.96,1010.56
+Hybrid + Cross-Encoder,What approval is required for remote work?,hr_policy.pdf,True,918.36,898.0
+Hybrid + Cross-Encoder,What percentage salary increase is guaranteed after an annual performance review?,hr_policy.pdf,True,950.53,926.53
+Hybrid + Cross-Encoder,Must employees share their passwords with colleagues?,it_security_policy.pdf,True,848.29,831.22
+Hybrid + Cross-Encoder,What authentication requirement applies to company accounts?,it_security_policy.pdf,True,1031.58,1000.5
+Hybrid + Cross-Encoder,Can confidential company information be shared externally without authorization?,it_security_policy.pdf,True,822.83,802.44
+Hybrid + Cross-Encoder,Where must employees report security incidents?,it_security_policy.pdf,True,873.6,845.99
+Hybrid + Cross-Encoder,What is the minimum password length required by the IT policy?,it_security_policy.pdf,True,815.01,794.25
+Hybrid + Cross-Encoder,How many annual leave days do employees receive each year?,leave_policy.pdf,True,916.19,885.26
+Hybrid + Cross-Encoder,When should employees notify their manager about sick leave?,leave_policy.pdf,True,1208.09,1152.34
+Hybrid + Cross-Encoder,What approval is required before taking planned leave?,leave_policy.pdf,True,875.9,857.14
+Hybrid + Cross-Encoder,How are public holiday schedules communicated?,leave_policy.pdf,True,1046.83,1027.56
+Hybrid + Cross-Encoder,What is the maximum number of unused leave days that can be carried forward?,leave_policy.pdf,True,931.22,903.99
+Hybrid + Cross-Encoder,Which department does employee John belong to?,employees.csv,True,173.66,150.09
+Hybrid + Cross-Encoder,Which department does employee Sarah belong to?,employees.csv,True,167.28,144.59
+Hybrid + Cross-Encoder,What is David's department?,employees.csv,True,187.51,165.74
+Hybrid + Cross-Encoder,Which department does Emma work in?,employees.csv,True,170.35,142.02
+Hybrid + Cross-Encoder,How many annual leave days remain for employee 101?,leaves.csv,True,857.74,834.81
+Hybrid + Cross-Encoder,How many annual leave days remain for employee 102?,leaves.csv,True,869.44,845.08
+Hybrid + Cross-Encoder,How many annual leave days remain for employee 103?,leaves.csv,True,835.52,802.15
+Hybrid + Cross-Encoder,What is John's email address in the employee records?,employees.csv,True,955.45,915.07
+Hybrid + Cross-Encoder,What is John's net salary for October 2026 according to the payslips table?,payslips,False,910.48,879.92
+Hybrid + Cross-Encoder,What is Sarah's net salary for October 2026 according to the payslips table?,payslips,False,857.7,831.69
+Hybrid + Cross-Encoder,What is David's net salary for October 2026 according to the payslips table?,payslips,False,858.12,830.82
+Hybrid + Cross-Encoder,What department does employee 103 belong to according to the SQL employees table?,employees,False,779.84,751.12
+Hybrid + Cross-Encoder,What is Sarah's salary in the SQL employees table?,employees,False,901.4,877.71
+Hybrid + Cross-Encoder,How many annual leave days remain for employee 102 in the SQL leaves table?,leaves,False,938.39,906.83
+Hybrid + Cross-Encoder,What is John's bonus amount in the SQL database?,employees,False,914.33,889.79

@@ -1,0 +1,24 @@
+RAG CONFIGURATION COMPARISON
+======================================================================
+
+Configuration: Vector Only
+Questions evaluated: 30
+Correct source hits: 20
+Source hit rate: 66.67%
+Average latency: 30.3 ms
+Average reranker latency: 0.0 ms
+----------------------------------------------------------------------
+Configuration: Hybrid Search
+Questions evaluated: 30
+Correct source hits: 23
+Source hit rate: 76.67%
+Average latency: 30.68 ms
+Average reranker latency: 0.0 ms
+----------------------------------------------------------------------
+Configuration: Hybrid + Cross-Encoder
+Questions evaluated: 30
+Correct source hits: 23
+Source hit rate: 76.67%
+Average latency: 820.24 ms
+Average reranker latency: 793.8 ms
+----------------------------------------------------------------------
