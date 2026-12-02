@@ -1,0 +1,7 @@
+{
+    "connector": "Employee Excel Connector",
+    "source": "task1_multi_format_ingestion/data/employee_data.xlsx",
+    "sync_schedule": "Every 24 hours",
+    "last_synced_at": "2026-12-02T07:24:54.178960+00:00",
+    "status": "SUCCESS"
+}

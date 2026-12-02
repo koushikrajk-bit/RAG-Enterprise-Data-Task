@@ -1,0 +1,3 @@
+configuration,faithfulness,answer_relevancy,context_precision,context_recall
+Vector Only,1.0,0.9041992012955373,0.9325757575410797,1.0
+Hybrid + Cross-Encoder,0.8181818181818182,0.7769497049299309,0.9575757575390909,1.0

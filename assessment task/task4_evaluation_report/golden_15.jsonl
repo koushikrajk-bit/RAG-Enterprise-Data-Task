@@ -1,0 +1,16 @@
+
+{"question":"What are the company's working hours?","expected_source":"company_policy.pdf","answerable":true}
+{"question":"How many annual leave days do employees receive?","expected_source":"company_policy.pdf","answerable":true}
+{"question":"Who approves employee leave requests?","expected_source":"company_policy.pdf","answerable":true}
+{"question":"What is the minimum password length?","expected_source":"it_security_policy.pdf","answerable":true}
+{"question":"Is multi-factor authentication mandatory?","expected_source":"it_security_policy.pdf","answerable":true}
+{"question":"How should employees report security incidents?","expected_source":"it_security_policy.pdf","answerable":true}
+{"question":"What benefits do eligible employees receive?","expected_source":"employee_handbook.docx","answerable":true}
+{"question":"What are the workplace safety responsibilities?","expected_source":"employee_handbook.docx","answerable":true}
+{"question":"What is the remaining annual leave balance for employee 101?","expected_source":"employee_data.xlsx","answerable":true}
+{"question":"Find information about HR-204 and its leave balance.","expected_source":"employee_data.xlsx","answerable":true}
+{"question":"What is the remaining annual leave balance for employee 102?","expected_source":"employee_data.xlsx","answerable":true}
+{"question":"What department does employee 101 work in?","expected_source":"employee_data.xlsx","answerable":true}
+{"question":"What is the company's salary revision schedule?","expected_source":null,"answerable":false}
+{"question":"How much is the company's annual relocation allowance?","expected_source":null,"answerable":false}
+{"question":"How many company stock options does each employee receive?","expected_source":null,"answerable":false}

@@ -1,0 +1,2181 @@
+[
+  {
+    "chunk_id": "it_security_policy.pdf_Page 1_1",
+    "text": "IT Security Policy Password Policy Passwords must contain at least 12 characters. Employees must use strong and unique passwords. Multi-factor authentication is mandatory for company systems. Passwords must never be shared with colleagues or external parties.",
+    "metadata": {
+      "source": "it_security_policy.pdf",
+      "page_or_section": "Page 1",
+      "created_date": "2026-12-02T06:36:05.429746+00:00",
+      "last_synced_at": "2026-12-02T06:36:05.429746+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "Text extraction"
+    }
+  },
+  {
+    "chunk_id": "it_security_policy.pdf_Page 2_1",
+    "text": "DATA SECURITY POLICY Employees must never share their passwords. Confidential company data must be protected. Report security incidents immediately to IT. Only authorized employees may access company systems.",
+    "metadata": {
+      "source": "it_security_policy.pdf",
+      "page_or_section": "Page 2",
+      "created_date": "2026-12-02T06:36:05.429746+00:00",
+      "last_synced_at": "2026-12-02T06:36:05.429746+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "OCR"
+    }
+  },
+  {
+    "chunk_id": "employee_handbook.docx_General_1",
+    "text": "Employee Handbook",
+    "metadata": {
+      "source": "employee_handbook.docx",
+      "page_or_section": "General",
+      "created_date": "2026-12-02T06:36:05.468022+00:00",
+      "last_synced_at": "2026-12-02T06:36:05.468022+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "DOCX extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_handbook.docx_Code of Conduct_1",
+    "text": "Employees must maintain professional conduct and respect colleagues and company policies. Employees should communicate professionally, avoid conflicts of interest, protect company property, and follow all applicable workplace rules.",
+    "metadata": {
+      "source": "employee_handbook.docx",
+      "page_or_section": "Code of Conduct",
+      "created_date": "2026-12-02T06:36:05.468022+00:00",
+      "last_synced_at": "2026-12-02T06:36:05.468022+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "DOCX extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_handbook.docx_Workplace Safety_1",
+    "text": "Employees must follow workplace safety procedures and report hazards to their supervisors. Emergency exits must remain clear. Workplace accidents and unsafe conditions must be reported to the appropriate department immediately.",
+    "metadata": {
+      "source": "employee_handbook.docx",
+      "page_or_section": "Workplace Safety",
+      "created_date": "2026-12-02T06:36:05.468022+00:00",
+      "last_synced_at": "2026-12-02T06:36:05.468022+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "DOCX extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_handbook.docx_Employee Benefits_1",
+    "text": "Eligible employees receive health insurance and paid leave according to company policy. Employees can contact the HR department for information about benefits, eligibility, enrollment, and policy questions.",
+    "metadata": {
+      "source": "employee_handbook.docx",
+      "page_or_section": "Employee Benefits",
+      "created_date": "2026-12-02T06:36:05.469021+00:00",
+      "last_synced_at": "2026-12-02T06:36:05.469021+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "DOCX extraction"
+    }
+  },
+  {
+    "chunk_id": "company_policy.pdf_Page 1_1",
+    "text": "Company Policy Manual Working Hours and Leave Policy Employees work from 9 AM to 6 PM, Monday to Friday. Employees should arrive on time and record their attendance using the approved attendance system. Employees receive 22 annual leave days per year. Leave requests require manager approval before the leave begins. Employees should submit planned leave requests in advance. Unused leave days follow the company's annual carry-forward policy.",
+    "metadata": {
+      "source": "company_policy.pdf",
+      "page_or_section": "Page 1",
+      "created_date": "2026-12-02T06:38:47.683383+00:00",
+      "last_synced_at": "2026-12-02T06:38:47.683383+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "Text extraction"
+    }
+  },
+  {
+    "chunk_id": "company_policy.pdf_Page 2_1",
+    "text": "Company Policy Manual Attendance and Remote Work Policy Employees must record daily attendance. Late arrivals must be reported to the manager. Any attendance correction must be submitted through the approved HR process. Employees may work remotely with manager approval. Remote employees must remain available during normal working hours and protect confidential company information. Managers are responsible for reviewing remote work requests.",
+    "metadata": {
+      "source": "company_policy.pdf",
+      "page_or_section": "Page 2",
+      "created_date": "2026-12-02T06:38:47.683383+00:00",
+      "last_synced_at": "2026-12-02T06:38:47.683383+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "Text extraction"
+    }
+  },
+  {
+    "chunk_id": "company_policy.pdf_Page 3_1",
+    "text": "Policy Update - December 2026 Updated policy: Employees should contact the HR department for clarification on annual leave balances and carry-forward rules.",
+    "metadata": {
+      "source": "company_policy.pdf",
+      "page_or_section": "Page 3",
+      "created_date": "2026-12-02T06:38:47.683383+00:00",
+      "last_synced_at": "2026-12-02T06:38:47.683383+00:00",
+      "allowed_roles": [
+        "employee",
+        "hr"
+      ],
+      "extraction_method": "Text extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 2_1",
+    "text": "emp_id: 101 | name: John | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 2",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 3_1",
+    "text": "emp_id: 102 | name: Sarah | department: HR | role: hr",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 3",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 4_1",
+    "text": "emp_id: 103 | name: David | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 4",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 5_1",
+    "text": "emp_id: 104 | name: Employee_104 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 5",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 6_1",
+    "text": "emp_id: 105 | name: Employee_105 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 6",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 7_1",
+    "text": "emp_id: 106 | name: Employee_106 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 7",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 8_1",
+    "text": "emp_id: 107 | name: Employee_107 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 8",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 9_1",
+    "text": "emp_id: 108 | name: Employee_108 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 9",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 10_1",
+    "text": "emp_id: 109 | name: Employee_109 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 10",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 11_1",
+    "text": "emp_id: 110 | name: Employee_110 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 11",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 12_1",
+    "text": "emp_id: 111 | name: Employee_111 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 12",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 13_1",
+    "text": "emp_id: 112 | name: Employee_112 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 13",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 14_1",
+    "text": "emp_id: 113 | name: Employee_113 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 14",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 15_1",
+    "text": "emp_id: 114 | name: Employee_114 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 15",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 16_1",
+    "text": "emp_id: 115 | name: Employee_115 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 16",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 17_1",
+    "text": "emp_id: 116 | name: Employee_116 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 17",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 18_1",
+    "text": "emp_id: 117 | name: Employee_117 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 18",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 19_1",
+    "text": "emp_id: 118 | name: Employee_118 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 19",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 20_1",
+    "text": "emp_id: 119 | name: Employee_119 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 20",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 21_1",
+    "text": "emp_id: 120 | name: Employee_120 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 21",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 22_1",
+    "text": "emp_id: 121 | name: Employee_121 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 22",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 23_1",
+    "text": "emp_id: 122 | name: Employee_122 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 23",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 24_1",
+    "text": "emp_id: 123 | name: Employee_123 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 24",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 25_1",
+    "text": "emp_id: 124 | name: Employee_124 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 25",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 26_1",
+    "text": "emp_id: 125 | name: Employee_125 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 26",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 27_1",
+    "text": "emp_id: 126 | name: Employee_126 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 27",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 28_1",
+    "text": "emp_id: 127 | name: Employee_127 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 28",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 29_1",
+    "text": "emp_id: 128 | name: Employee_128 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 29",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 30_1",
+    "text": "emp_id: 129 | name: Employee_129 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 30",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 31_1",
+    "text": "emp_id: 130 | name: Employee_130 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 31",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 32_1",
+    "text": "emp_id: 131 | name: Employee_131 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 32",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 33_1",
+    "text": "emp_id: 132 | name: Employee_132 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 33",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 34_1",
+    "text": "emp_id: 133 | name: Employee_133 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 34",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 35_1",
+    "text": "emp_id: 134 | name: Employee_134 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 35",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 36_1",
+    "text": "emp_id: 135 | name: Employee_135 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 36",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 37_1",
+    "text": "emp_id: 136 | name: Employee_136 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 37",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 38_1",
+    "text": "emp_id: 137 | name: Employee_137 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 38",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 39_1",
+    "text": "emp_id: 138 | name: Employee_138 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 39",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 40_1",
+    "text": "emp_id: 139 | name: Employee_139 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 40",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 41_1",
+    "text": "emp_id: 140 | name: Employee_140 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 41",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 42_1",
+    "text": "emp_id: 141 | name: Employee_141 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 42",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 43_1",
+    "text": "emp_id: 142 | name: Employee_142 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 43",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 44_1",
+    "text": "emp_id: 143 | name: Employee_143 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 44",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 45_1",
+    "text": "emp_id: 144 | name: Employee_144 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 45",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 46_1",
+    "text": "emp_id: 145 | name: Employee_145 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 46",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 47_1",
+    "text": "emp_id: 146 | name: Employee_146 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 47",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 48_1",
+    "text": "emp_id: 147 | name: Employee_147 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 48",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 49_1",
+    "text": "emp_id: 148 | name: Employee_148 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 49",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 50_1",
+    "text": "emp_id: 149 | name: Employee_149 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 50",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 51_1",
+    "text": "emp_id: 150 | name: Employee_150 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 51",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 52_1",
+    "text": "emp_id: 151 | name: Employee_151 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 52",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 53_1",
+    "text": "emp_id: 152 | name: Employee_152 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 53",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 54_1",
+    "text": "emp_id: 153 | name: Employee_153 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 54",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 55_1",
+    "text": "emp_id: 154 | name: Employee_154 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 55",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 56_1",
+    "text": "emp_id: 155 | name: Employee_155 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 56",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 57_1",
+    "text": "emp_id: 156 | name: Employee_156 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 57",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 58_1",
+    "text": "emp_id: 157 | name: Employee_157 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 58",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 59_1",
+    "text": "emp_id: 158 | name: Employee_158 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 59",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 60_1",
+    "text": "emp_id: 159 | name: Employee_159 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 60",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 61_1",
+    "text": "emp_id: 160 | name: Employee_160 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 61",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 62_1",
+    "text": "emp_id: 161 | name: Employee_161 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 62",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 63_1",
+    "text": "emp_id: 162 | name: Employee_162 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 63",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 64_1",
+    "text": "emp_id: 163 | name: Employee_163 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 64",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 65_1",
+    "text": "emp_id: 164 | name: Employee_164 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 65",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 66_1",
+    "text": "emp_id: 165 | name: Employee_165 | department: Marketing | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 66",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 67_1",
+    "text": "emp_id: 166 | name: Employee_166 | department: Engineering | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 67",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 68_1",
+    "text": "emp_id: 167 | name: Employee_167 | department: IT | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 68",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 69_1",
+    "text": "emp_id: 168 | name: Employee_168 | department: HR | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 69",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 70_1",
+    "text": "emp_id: 169 | name: Employee_169 | department: Finance | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 70",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 71_1",
+    "text": "emp_id: 170 | name: Employee_170 | department: Sales | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 71",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 72_1",
+    "text": "emp_id: 171 | name: Employee_171 | department: Operations | role: employee",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 72",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 73_1",
+    "text": "emp_id: 204 | name: HR-204 | department: HR | role: hr",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 73",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: Employees, Row: 74_1",
+    "text": "emp_id: 204 | name: HR-204 | department: HR | role: hr",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: Employees, Row: 74",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 2_1",
+    "text": "emp_id: 101 | annual_leave: 20 | remaining_days: 15",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 2",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 3_1",
+    "text": "emp_id: 102 | annual_leave: 20 | remaining_days: 18",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 3",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 4_1",
+    "text": "emp_id: 103 | annual_leave: 20 | remaining_days: 12",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 4",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 5_1",
+    "text": "emp_id: 104 | annual_leave: 20 | remaining_days: 13",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 5",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 6_1",
+    "text": "emp_id: 105 | annual_leave: 20 | remaining_days: 20",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 6",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 7_1",
+    "text": "emp_id: 106 | annual_leave: 20 | remaining_days: 11",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 7",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 8_1",
+    "text": "emp_id: 107 | annual_leave: 20 | remaining_days: 18",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 8",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 9_1",
+    "text": "emp_id: 108 | annual_leave: 20 | remaining_days: 9",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 9",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 10_1",
+    "text": "emp_id: 109 | annual_leave: 20 | remaining_days: 16",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 10",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 11_1",
+    "text": "emp_id: 110 | annual_leave: 20 | remaining_days: 7",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 11",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 12_1",
+    "text": "emp_id: 111 | annual_leave: 20 | remaining_days: 14",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 12",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 13_1",
+    "text": "emp_id: 112 | annual_leave: 20 | remaining_days: 5",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 13",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 14_1",
+    "text": "emp_id: 113 | annual_leave: 20 | remaining_days: 12",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 14",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 15_1",
+    "text": "emp_id: 114 | annual_leave: 20 | remaining_days: 19",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 15",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 16_1",
+    "text": "emp_id: 115 | annual_leave: 20 | remaining_days: 10",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 16",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 17_1",
+    "text": "emp_id: 116 | annual_leave: 20 | remaining_days: 17",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 17",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 18_1",
+    "text": "emp_id: 117 | annual_leave: 20 | remaining_days: 8",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 18",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 19_1",
+    "text": "emp_id: 118 | annual_leave: 20 | remaining_days: 15",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 19",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 20_1",
+    "text": "emp_id: 119 | annual_leave: 20 | remaining_days: 6",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 20",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 21_1",
+    "text": "emp_id: 120 | annual_leave: 20 | remaining_days: 13",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 21",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 22_1",
+    "text": "emp_id: 121 | annual_leave: 20 | remaining_days: 20",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 22",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 23_1",
+    "text": "emp_id: 122 | annual_leave: 20 | remaining_days: 11",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 23",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 24_1",
+    "text": "emp_id: 123 | annual_leave: 20 | remaining_days: 18",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 24",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 25_1",
+    "text": "emp_id: 124 | annual_leave: 20 | remaining_days: 9",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 25",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 26_1",
+    "text": "emp_id: 125 | annual_leave: 20 | remaining_days: 16",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 26",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 27_1",
+    "text": "emp_id: 126 | annual_leave: 20 | remaining_days: 7",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 27",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 28_1",
+    "text": "emp_id: 127 | annual_leave: 20 | remaining_days: 14",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 28",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 29_1",
+    "text": "emp_id: 128 | annual_leave: 20 | remaining_days: 5",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 29",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 30_1",
+    "text": "emp_id: 129 | annual_leave: 20 | remaining_days: 12",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 30",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 31_1",
+    "text": "emp_id: 130 | annual_leave: 20 | remaining_days: 19",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 31",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 32_1",
+    "text": "emp_id: 131 | annual_leave: 20 | remaining_days: 10",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 32",
+      "created_date": "2026-12-02T07:09:04.221437+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.221437+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 33_1",
+    "text": "emp_id: 132 | annual_leave: 20 | remaining_days: 17",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 33",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 34_1",
+    "text": "emp_id: 133 | annual_leave: 20 | remaining_days: 8",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 34",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 35_1",
+    "text": "emp_id: 134 | annual_leave: 20 | remaining_days: 15",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 35",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 36_1",
+    "text": "emp_id: 135 | annual_leave: 20 | remaining_days: 6",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 36",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 37_1",
+    "text": "emp_id: 136 | annual_leave: 20 | remaining_days: 13",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 37",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 38_1",
+    "text": "emp_id: 137 | annual_leave: 20 | remaining_days: 20",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 38",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 39_1",
+    "text": "emp_id: 138 | annual_leave: 20 | remaining_days: 11",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 39",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 40_1",
+    "text": "emp_id: 139 | annual_leave: 20 | remaining_days: 18",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 40",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 41_1",
+    "text": "emp_id: 140 | annual_leave: 20 | remaining_days: 9",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 41",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 42_1",
+    "text": "emp_id: 141 | annual_leave: 20 | remaining_days: 16",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 42",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 43_1",
+    "text": "emp_id: 142 | annual_leave: 20 | remaining_days: 7",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 43",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 44_1",
+    "text": "emp_id: 143 | annual_leave: 20 | remaining_days: 14",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 44",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 45_1",
+    "text": "emp_id: 144 | annual_leave: 20 | remaining_days: 5",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 45",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 46_1",
+    "text": "emp_id: 145 | annual_leave: 20 | remaining_days: 12",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 46",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 47_1",
+    "text": "emp_id: 146 | annual_leave: 20 | remaining_days: 19",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 47",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 48_1",
+    "text": "emp_id: 147 | annual_leave: 20 | remaining_days: 10",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 48",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 49_1",
+    "text": "emp_id: 148 | annual_leave: 20 | remaining_days: 17",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 49",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 50_1",
+    "text": "emp_id: 149 | annual_leave: 20 | remaining_days: 8",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 50",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 51_1",
+    "text": "emp_id: 150 | annual_leave: 20 | remaining_days: 15",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 51",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 52_1",
+    "text": "emp_id: 151 | annual_leave: 20 | remaining_days: 6",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 52",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 53_1",
+    "text": "emp_id: 152 | annual_leave: 20 | remaining_days: 13",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 53",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 54_1",
+    "text": "emp_id: 153 | annual_leave: 20 | remaining_days: 20",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 54",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 55_1",
+    "text": "emp_id: 154 | annual_leave: 20 | remaining_days: 11",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 55",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 56_1",
+    "text": "emp_id: 155 | annual_leave: 20 | remaining_days: 18",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 56",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 57_1",
+    "text": "emp_id: 156 | annual_leave: 20 | remaining_days: 9",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 57",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 58_1",
+    "text": "emp_id: 157 | annual_leave: 20 | remaining_days: 16",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 58",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 59_1",
+    "text": "emp_id: 158 | annual_leave: 20 | remaining_days: 7",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 59",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 60_1",
+    "text": "emp_id: 159 | annual_leave: 20 | remaining_days: 14",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 60",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 61_1",
+    "text": "emp_id: 160 | annual_leave: 20 | remaining_days: 5",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 61",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 62_1",
+    "text": "emp_id: 161 | annual_leave: 20 | remaining_days: 12",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 62",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 63_1",
+    "text": "emp_id: 162 | annual_leave: 20 | remaining_days: 19",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 63",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 64_1",
+    "text": "emp_id: 163 | annual_leave: 20 | remaining_days: 10",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 64",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 65_1",
+    "text": "emp_id: 164 | annual_leave: 20 | remaining_days: 17",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 65",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 66_1",
+    "text": "emp_id: 165 | annual_leave: 20 | remaining_days: 8",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 66",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 67_1",
+    "text": "emp_id: 166 | annual_leave: 20 | remaining_days: 15",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 67",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 68_1",
+    "text": "emp_id: 167 | annual_leave: 20 | remaining_days: 6",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 68",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 69_1",
+    "text": "emp_id: 168 | annual_leave: 20 | remaining_days: 13",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 69",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 70_1",
+    "text": "emp_id: 169 | annual_leave: 20 | remaining_days: 20",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 70",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 71_1",
+    "text": "emp_id: 170 | annual_leave: 20 | remaining_days: 11",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 71",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 72_1",
+    "text": "emp_id: 171 | annual_leave: 20 | remaining_days: 18",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 72",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 73_1",
+    "text": "emp_id: 204 | annual_leave: 20 | remaining_days: 14",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 73",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  },
+  {
+    "chunk_id": "employee_data.xlsx_Sheet: LeaveData, Row: 74_1",
+    "text": "emp_id: 204 | annual_leave: 20 | remaining_days: 14",
+    "metadata": {
+      "source": "employee_data.xlsx",
+      "page_or_section": "Sheet: LeaveData, Row: 74",
+      "created_date": "2026-12-02T07:09:04.222433+00:00",
+      "last_synced_at": "2026-12-02T07:09:04.222433+00:00",
+      "allowed_roles": [
+        "hr"
+      ],
+      "extraction_method": "Excel extraction"
+    }
+  }
+]

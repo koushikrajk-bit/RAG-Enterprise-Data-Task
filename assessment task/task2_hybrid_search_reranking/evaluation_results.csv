@@ -1,0 +1,41 @@
+question,method,expected_source,retrieved_sources,hit_at_3
+What are the company's working hours?,bm25,company_policy.pdf,company_policy.pdf;company_policy.pdf;company_policy.pdf,True
+What are the company's working hours?,vector,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+What are the company's working hours?,hybrid,company_policy.pdf,company_policy.pdf;company_policy.pdf;company_policy.pdf,True
+What are the company's working hours?,reranker,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+How many annual leave days do employees receive?,bm25,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+How many annual leave days do employees receive?,vector,company_policy.pdf,company_policy.pdf;employee_handbook.docx;company_policy.pdf,True
+How many annual leave days do employees receive?,hybrid,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+How many annual leave days do employees receive?,reranker,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+Who approves employee leave requests?,bm25,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+Who approves employee leave requests?,vector,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+Who approves employee leave requests?,hybrid,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+Who approves employee leave requests?,reranker,company_policy.pdf,company_policy.pdf;company_policy.pdf;employee_handbook.docx,True
+What is the minimum password length?,bm25,it_security_policy.pdf,it_security_policy.pdf;company_policy.pdf;company_policy.pdf,True
+What is the minimum password length?,vector,it_security_policy.pdf,it_security_policy.pdf;it_security_policy.pdf;employee_handbook.docx,True
+What is the minimum password length?,hybrid,it_security_policy.pdf,it_security_policy.pdf;company_policy.pdf;it_security_policy.pdf,True
+What is the minimum password length?,reranker,it_security_policy.pdf,it_security_policy.pdf;it_security_policy.pdf;employee_handbook.docx,True
+Is multi-factor authentication mandatory?,bm25,it_security_policy.pdf,it_security_policy.pdf;it_security_policy.pdf;employee_handbook.docx,True
+Is multi-factor authentication mandatory?,vector,it_security_policy.pdf,it_security_policy.pdf;it_security_policy.pdf;employee_handbook.docx,True
+Is multi-factor authentication mandatory?,hybrid,it_security_policy.pdf,it_security_policy.pdf;it_security_policy.pdf;employee_handbook.docx,True
+Is multi-factor authentication mandatory?,reranker,it_security_policy.pdf,it_security_policy.pdf;employee_handbook.docx;it_security_policy.pdf,True
+How should employees report security incidents?,bm25,it_security_policy.pdf,it_security_policy.pdf;employee_handbook.docx;company_policy.pdf,True
+How should employees report security incidents?,vector,it_security_policy.pdf,it_security_policy.pdf;employee_handbook.docx;it_security_policy.pdf,True
+How should employees report security incidents?,hybrid,it_security_policy.pdf,it_security_policy.pdf;employee_handbook.docx;employee_handbook.docx,True
+How should employees report security incidents?,reranker,it_security_policy.pdf,it_security_policy.pdf;employee_handbook.docx;employee_handbook.docx,True
+What benefits do eligible employees receive?,bm25,employee_handbook.docx,employee_handbook.docx;it_security_policy.pdf;employee_handbook.docx,True
+What benefits do eligible employees receive?,vector,employee_handbook.docx,employee_handbook.docx;company_policy.pdf;employee_handbook.docx,True
+What benefits do eligible employees receive?,hybrid,employee_handbook.docx,employee_handbook.docx;employee_handbook.docx;it_security_policy.pdf,True
+What benefits do eligible employees receive?,reranker,employee_handbook.docx,employee_handbook.docx;employee_handbook.docx;company_policy.pdf,True
+What are the workplace safety responsibilities?,bm25,employee_handbook.docx,employee_handbook.docx;company_policy.pdf;employee_handbook.docx,True
+What are the workplace safety responsibilities?,vector,employee_handbook.docx,employee_handbook.docx;employee_handbook.docx;it_security_policy.pdf,True
+What are the workplace safety responsibilities?,hybrid,employee_handbook.docx,employee_handbook.docx;employee_handbook.docx;company_policy.pdf,True
+What are the workplace safety responsibilities?,reranker,employee_handbook.docx,employee_handbook.docx;employee_handbook.docx;company_policy.pdf,True
+What is the remaining annual leave balance for employee 101?,bm25,employee_data.xlsx,company_policy.pdf;company_policy.pdf;employee_handbook.docx,False
+What is the remaining annual leave balance for employee 101?,vector,employee_data.xlsx,company_policy.pdf;employee_data.xlsx;employee_data.xlsx,True
+What is the remaining annual leave balance for employee 101?,hybrid,employee_data.xlsx,company_policy.pdf;company_policy.pdf;employee_data.xlsx,True
+What is the remaining annual leave balance for employee 101?,reranker,employee_data.xlsx,employee_data.xlsx;company_policy.pdf;company_policy.pdf,True
+Find information about HR-204 and its leave balance.,bm25,employee_data.xlsx,employee_handbook.docx;company_policy.pdf;company_policy.pdf,False
+Find information about HR-204 and its leave balance.,vector,employee_data.xlsx,employee_data.xlsx;employee_data.xlsx;employee_data.xlsx,True
+Find information about HR-204 and its leave balance.,hybrid,employee_data.xlsx,employee_handbook.docx;employee_data.xlsx;company_policy.pdf,True
+Find information about HR-204 and its leave balance.,reranker,employee_data.xlsx,company_policy.pdf;employee_data.xlsx;employee_data.xlsx,True
